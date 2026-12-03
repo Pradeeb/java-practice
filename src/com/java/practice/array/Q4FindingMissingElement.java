@@ -16,15 +16,13 @@ public class Q4FindingMissingElement {
 		
 		Arrays.sort(arr);
 		
-		int start=1;
-		for(int i = 0; i <= arr.length -1 ;i++) {
-			
-			if(start != arr[i]) {
-				return start;
-			}
-			start++;
-		}
-		return start;
+		 for (int i = 0; i < arr.length; i++) {
+
+	            if (arr[i] != i + 1) {
+	                return i + 1;
+	            }
+	        }
+		return arr.length + 1;
 	}
 
 }

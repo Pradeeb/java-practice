@@ -68,6 +68,7 @@ public class SelectionSort {
 	            int temp = arr[minIndex];
 	            arr[minIndex] = arr[i];
 	            arr[i] = temp;
+	            System.err.println(Arrays.toString(arr));
 	        }
 		 System.out.println(Arrays.toString(arr));
 		 
